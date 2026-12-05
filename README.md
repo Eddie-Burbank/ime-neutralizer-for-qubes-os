@@ -7,7 +7,7 @@ This is a simple script which disables and neutralizes the IME (Intel Management
 1. Download script from here in any AppVM.
 
 2. Copy script to dom0: <br>
-   ```bash qvm-run --pass-io VM_NAME 'cat /home/user/Downloads/ime_neutralize.sh' > /home/USERNAME/ime_neutralize.sh```
+   ```bash qvm-run --pass-io <VM_NAME> 'cat /home/user/Downloads/ime_neutralize.sh' > /home/<USERNAME>/ime_neutralize.sh```
 
 4. Make script executable:<br>
    ```bash sudo chmod +x ime_neutralize.sh```
