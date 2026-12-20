@@ -19,6 +19,6 @@ This is a simple script which disables and neutralizes the IME (Intel Management
    ```bash sudo reboot```
 
 7. Once back in system, run:<br>
-   ```bash lsmod | grep mei<br>```
+   ```bash lsmod | grep mei```
 
    Zero output means the neutralization was successful.
